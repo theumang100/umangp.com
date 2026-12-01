@@ -1,0 +1,52 @@
+name: Deploy site
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+# Publishing build/ onto the existing gh-pages branch needs a push.
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-gh-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        # Actions sets CI=true, and some toolchains then fail the job on
+        # lint warnings. Keep warnings from failing this deploy.
+        run: npm run build
+        env:
+          CI: "false"
+
+      - name: Confirm CNAME and SPA fallback
+        run: |
+          test -s build/404.html
+          test "$(tr -d '[:space:]' < build/CNAME)" = "umangp.com"
+
+      - name: Publish build/ to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./build
+          # Vite copies public/CNAME into build/. Set it here as well so
+          # the published branch keeps umangp.com even if that copy is missing.
+          cname: umangp.com
