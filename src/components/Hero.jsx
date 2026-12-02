@@ -7,9 +7,6 @@ function Hero() {
         <h1>Umang Patel</h1>
         <p>I like to develop software and solve errors.</p>
         <p>Software Engineer II at Amgen.</p>
-        <a className="github_button" href={`mailto:${profile.email}`}>
-          Email
-        </a>
         <a className="github_button" href={profile.github} target="_blank" rel="noreferrer noopener me">
           GitHub
           <span className="sr-only"> (opens in a new tab)</span>
