@@ -7,7 +7,6 @@ function Projects() {
       <div className="description_container">
         <div className="container">
           <h1>Projects.</h1>
-          <p>Three public repositories.</p>
         </div>
       </div>
       <div className="about_me_info">
