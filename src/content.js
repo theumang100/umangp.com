@@ -6,6 +6,8 @@ export const profile = {
   x: "https://x.com/oomangpatel",
   xHandle: "@oomangpatel",
   site: "https://umangp.com",
+  intro:
+    "This website is a reflection of my portfolio. It is a place to showcase the projects I build and the write-ups and blog walkthroughs behind them.",
 };
 
 // The only repositories shown on the site.
