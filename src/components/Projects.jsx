@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { profile, projects } from "../content.js";
+import { projects } from "../content.js";
 
 function Projects() {
   return (
@@ -7,7 +7,7 @@ function Projects() {
       <div className="description_container">
         <div className="container">
           <h1>Projects.</h1>
-          <p>A few public repositories. The rest are on GitHub.</p>
+          <p>Three public repositories.</p>
         </div>
       </div>
       <div className="about_me_info">
@@ -33,10 +33,6 @@ function Projects() {
               )}
             </article>
           ))}
-          <a className="github_button" href={profile.github} target="_blank" rel="noreferrer noopener me">
-            All repositories
-            <span className="sr-only"> (opens in a new tab)</span>
-          </a>
         </div>
       </div>
     </section>
