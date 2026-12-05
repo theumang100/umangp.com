@@ -68,6 +68,11 @@
     background-color: var(--dark-background-intro);
 }
 
+[data-theme="dark"] #projects {
+    background-color: var(--dark-background-lower);
+    border-top-color: var(--yellow-orange);
+}
+
 [data-theme="dark"] .description_container h1 {
     color: white;
 }
