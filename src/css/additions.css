@@ -216,3 +216,15 @@ main .description_container.page_start {
         font-size: 1.3rem;
     }
 }
+
+/* The hero and the Projects heading both used the light band, so on
+   small screens they read as one block. Keep the heading with the
+   project list and rule the section off from the intro. */
+#projects {
+    background-color: var(--background);
+    border-top: 3px solid var(--border-color);
+}
+
+#projects .description_container {
+    background-color: transparent;
+}
