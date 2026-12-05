@@ -26,6 +26,6 @@ npm run deploy
 
 ## Content
 
-The page opens with that short portfolio note, then three public GitHub projects, a blog, and contact links for GitHub, LinkedIn, and X. It does not repeat the resume, and it does not list an email address, phone number, or address.
+The page opens with that short portfolio note, then four public GitHub projects, a blog, and contact links for GitHub, LinkedIn, and X. It does not repeat the resume, and it does not list an email address, phone number, or address.
 
 Add a post by creating `src/posts/your-slug.md` with `title`, `date`, `repo`, and `excerpt` at the top, then the Markdown body. The blog is at `/blog` and `/blog/your-slug`. `npm run build` copies `index.html` to `404.html` so those paths still load on GitHub Pages.

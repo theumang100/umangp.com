@@ -56,6 +56,28 @@ main .description_container {
     margin-top: 0;
 }
 
+/* Hero and the shared section-heading band use the same light background.
+   Projects sits directly under the hero, so give the heading and the list
+   one surface, and mark the break with the same hard border the buttons use. */
+#projects {
+    background-color: var(--background);
+    border-top: 5px solid var(--border-color);
+}
+
+#projects .description_container {
+    background-color: transparent;
+    padding-top: 2.5rem;
+    padding-bottom: 0;
+}
+
+#projects .description_container h1 {
+    margin-bottom: 0;
+}
+
+#projects .about_me_info {
+    margin-top: 1.5rem;
+}
+
 main .description_container.page_start {
     margin-top: 5rem;
 }
