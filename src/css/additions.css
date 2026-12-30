@@ -3,6 +3,7 @@
 a.head_menu_link[aria-current="true"] {
     background: var(--yellow);
     color: #1b1d25;
+    text-decoration: none;
 }
 
 button.github_button {
@@ -23,6 +24,19 @@ button.github_button {
 button.github_button:hover {
     background-color: var(--light-green);
     color: #fff;
+}
+
+a.github_button_secondary,
+button.github_button_secondary {
+    background-color: var(--background);
+    color: var(--heading-color);
+}
+
+a.github_button_secondary:hover,
+button.github_button_secondary:hover {
+    background-color: var(--yellow);
+    color: #1b1d25;
+    border-color: var(--border-color);
 }
 
 .header_row {
@@ -59,6 +73,11 @@ main .description_container {
 /* Hero and the shared section-heading band use the same light background.
    Projects sits directly under the hero, so give the heading and the list
    one surface, and mark the break with the same hard border the buttons use. */
+#projects,
+#contact {
+    scroll-margin-top: 5.5rem;
+}
+
 #projects {
     background-color: var(--background);
     border-top: 5px solid var(--border-color);
@@ -100,6 +119,16 @@ main .description_container.page_start {
 .post_body p,
 .post_body li {
     font-size: 1.15rem;
+}
+
+.post_body ul,
+.post_body ol {
+    margin: 0 0 1.25rem;
+    padding-left: 1.35rem;
+}
+
+.post_body li {
+    margin-bottom: 0.35rem;
 }
 
 .post_body pre {
@@ -153,8 +182,106 @@ main .description_container.page_start {
     color: var(--heading-color);
     border-bottom: 1px solid var(--border-color);
     padding-bottom: 0.35rem;
-    margin: 0 0 1rem;
+    margin: 0 0 0.45rem;
     overflow-wrap: anywhere;
+}
+
+.project_slug {
+    font-family: var(--heading-font-family);
+    font-size: 0.92rem;
+    letter-spacing: 0.01em;
+    color: var(--light-font-color);
+    margin: 0 0 1rem;
+}
+
+.project_actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+    margin: 0.25rem 0 0.5rem;
+}
+
+.project_actions .github_button {
+    margin: 0 0.35rem 0.5rem 0;
+}
+
+.contact_links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.15rem;
+}
+
+.contact_links li {
+    margin: 0;
+}
+
+a.contact_card {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    min-height: 4.6rem;
+    padding: 0.95rem 1.05rem;
+    border: 3px solid var(--border-color);
+    box-shadow: 5px 5px var(--border-color);
+    background: var(--background);
+    color: var(--heading-color);
+    text-decoration: none;
+}
+
+a.contact_card:hover {
+    background: var(--yellow);
+    color: #1b1d25;
+    text-decoration: none;
+}
+
+.contact_icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.15rem;
+    height: 2.15rem;
+    flex: 0 0 auto;
+}
+
+.contact_icon svg {
+    width: 1.45rem;
+    height: 1.45rem;
+}
+
+.contact_copy {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    min-width: 0;
+}
+
+.contact_platform {
+    font-family: var(--heading-font-family);
+    font-size: 1.15rem;
+    line-height: 1.2;
+}
+
+.contact_handle {
+    font-family: var(--heading-font-family);
+    font-size: 0.88rem;
+    color: var(--medium-font-color);
+    overflow-wrap: anywhere;
+}
+
+a.contact_card:hover .contact_handle {
+    color: #1b1d25;
+}
+
+.role_block h2 a,
+.post_list_link,
+.post_body a,
+.description_container a,
+.site_footer a {
+    color: var(--link-color);
 }
 
 .role_meta {
@@ -166,11 +293,9 @@ main .description_container.page_start {
     margin-bottom: 0.75rem;
 }
 
-.about_me_info a,
+.about_me_info a:not(.github_button):not(.contact_card),
 .intro_container a:not(.github_button) {
     color: var(--link-color);
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
 }
 
 .site_footer {
@@ -191,6 +316,13 @@ main .description_container.page_start {
     padding: 0.4rem 0.7rem;
     z-index: 5;
     font-family: var(--heading-font-family);
+    text-decoration: none;
+}
+
+.skip:hover,
+.skip:focus {
+    color: #1b1d25;
+    text-decoration: none;
 }
 
 .skip:focus {
@@ -211,6 +343,11 @@ main .description_container.page_start {
     .intro_container,
     main .description_container.page_start {
         margin-top: 8rem;
+    }
+
+    #projects,
+    #contact {
+        scroll-margin-top: 8.5rem;
     }
 
     h1,
@@ -236,5 +373,9 @@ main .description_container.page_start {
 
     .role_block h2 {
         font-size: 1.3rem;
+    }
+
+    .project_actions .github_button {
+        margin-top: 0.35rem;
     }
 }

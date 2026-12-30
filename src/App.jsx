@@ -7,10 +7,21 @@ import BlogIndex from "./pages/BlogIndex.jsx";
 import BlogPost from "./pages/BlogPost.jsx";
 
 function ScrollToTop() {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
   useEffect(() => {
+    if (hash) {
+      const id = decodeURIComponent(hash.slice(1));
+      const scrollToHash = () => {
+        const target = document.getElementById(id);
+        if (target) target.scrollIntoView();
+      };
+      scrollToHash();
+      const frame = window.requestAnimationFrame(scrollToHash);
+      return () => window.cancelAnimationFrame(frame);
+    }
     window.scrollTo(0, 0);
-  }, [pathname]);
+    return undefined;
+  }, [pathname, hash]);
   return null;
 }
 

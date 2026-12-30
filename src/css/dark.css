@@ -15,8 +15,9 @@
     --dark-background-lower: #1f2022;
     --light-background-hover: #e1e6ed;
     --border: #d6d9de;
-    --link-color: #5183f5;
-    --link-color-darker: #364fc7;
+    --link-color: #f0c94a;
+    --link-color-darker: #ffe27a;
+    --link-underline: rgba(240, 201, 74, 0.45);
     --navbar-color: #1d1d1d;
     --blockquote: #edf2ff;
     --transparent-text: rgba(0, 0, 0, 0.7);
@@ -54,6 +55,7 @@
     background-color: var(--dark-background-intro);
     box-shadow: 5px 5px var(--dark-background-github-button);
     color: #fff;
+    text-decoration: none;
 }
 
 [data-theme="dark"] a.github_button:hover,
@@ -61,7 +63,23 @@
     border: 3px solid var(--link-color);
     background-color: var(--dark-background-intro);
     box-shadow: 5px 5px var(--link-color-darker);
+    color: #fff;
+    text-decoration: none;
     transition: none;
+}
+
+[data-theme="dark"] a.github_button_secondary,
+[data-theme="dark"] button.github_button_secondary {
+    background-color: transparent;
+    color: #f3f4f6;
+    border-color: var(--yellow-orange);
+    box-shadow: 5px 5px var(--yellow-orange);
+}
+
+[data-theme="dark"] a.github_button_secondary:hover,
+[data-theme="dark"] button.github_button_secondary:hover {
+    background-color: var(--dark-background-intro);
+    color: #fff;
 }
 
 [data-theme="dark"] .description_container {
@@ -88,13 +106,41 @@
 
 [data-theme="dark"] .smallinfo_container h1,
 [data-theme="dark"] .role_block h2 {
-    color: var(--dark-font-color-description-subtitle);
+    color: #f3f4f6;
     border-bottom: 1px solid var(--dark-font-color-intro);
 }
 
-[data-theme="dark"] .smallinfo_container a,
-[data-theme="dark"] .about_me_info a {
+[data-theme="dark"] .smallinfo_container a:not(.contact_card),
+[data-theme="dark"] .about_me_info a:not(.github_button),
+[data-theme="dark"] .description_container a,
+[data-theme="dark"] .site_footer a,
+[data-theme="dark"] .post_body a,
+[data-theme="dark"] .role_block h2 a {
     color: var(--link-color);
+}
+
+[data-theme="dark"] .project_slug {
+    color: var(--dark-font-color-intro);
+}
+
+[data-theme="dark"] a.contact_card {
+    background: var(--dark-background-intro);
+    color: #f3f4f6;
+    border-color: var(--dark-border-githun-button);
+    box-shadow: 5px 5px var(--dark-background-github-button);
+    text-decoration: none;
+}
+
+[data-theme="dark"] a.contact_card:hover {
+    background: var(--dark-background-intro);
+    color: #fff;
+    border-color: var(--link-color);
+    box-shadow: 5px 5px var(--link-color-darker);
+}
+
+[data-theme="dark"] .contact_handle,
+[data-theme="dark"] a.contact_card:hover .contact_handle {
+    color: var(--dark-font-color-intro);
 }
 
 [data-theme="dark"] .about_me_info {
