@@ -10,8 +10,8 @@ function Hero() {
           GitHub
           <span className="sr-only"> (opens in a new tab)</span>
         </a>
-        <a className="github_button" href={profile.linkedin} target="_blank" rel="noreferrer noopener me">
-          LinkedIn
+        <a className="github_button" href={profile.x} target="_blank" rel="noreferrer noopener me">
+          X
           <span className="sr-only"> (opens in a new tab)</span>
         </a>
       </div>
