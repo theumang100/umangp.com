@@ -30,7 +30,10 @@ function BlogPost() {
             {post.repo ? (
               <>
                 {" · "}
-                <a href={post.repo}>Repository</a>
+                <a href={post.repo} target="_blank" rel="noreferrer noopener">
+                  Repository
+                  <span className="sr-only"> (opens in a new tab)</span>
+                </a>
               </>
             ) : null}
           </p>

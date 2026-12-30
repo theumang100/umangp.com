@@ -15,13 +15,16 @@ export const profile = {
 export const projects = [
   {
     name: "llm-from-scratch",
+    title: "LLM From Scratch",
     url: "https://github.com/theumang100/llm-from-scratch",
     languages: ["Python"],
     description:
       "A GPT-style language model implemented in PyTorch, written as a study companion to Sebastian Raschka's Build a Large Language Model (From Scratch). It includes a BPE tokenizer, causal multi-head attention, a pretraining loop, loading the published OpenAI GPT-2 124M weights, spam classification and instruction fine-tuning, LoRA, and tests with CI.",
+    walkthrough: "/blog/llm-from-scratch",
   },
   {
     name: "object_detection_with_voice_alert",
+    title: "Object Detection with Voice Alert",
     url: "https://github.com/theumang100/object_detection_with_voice_alert",
     languages: ["Java"],
     description: "Android app for detecting object and gives voice alert.",
@@ -29,16 +32,19 @@ export const projects = [
   },
   {
     name: "BackgroundAnimation-AR",
+    title: "AR Background Animation",
     url: "https://github.com/theumang100/BackgroundAnimation-AR",
     languages: [],
     description: "Created the AR effect for background changing for facebook Devpost hackathon.",
   },
   {
     name: "file-storage-system",
+    title: "File Storage System",
     url: "https://github.com/theumang100/file-storage-system",
     languages: ["C"],
     description:
       "Concurrent userspace block storage engine for Linux, with a sharded LRU cache, written in C.",
+    walkthrough: "/blog/file-storage-system",
   },
 ];
 
